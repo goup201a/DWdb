@@ -59,3 +59,7 @@ alter table tbl_member change column memAddr memAdd varchar(100);
 
 -- 테이블 삭제
 drop table tbl_member;
+
+-- -------------------------------------------------------------------------
+
+
